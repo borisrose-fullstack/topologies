@@ -16,10 +16,6 @@
 
 - v1.0.0 — Première publication
 
-### Aperçu
-
-<img src="./TP01_insight.png">
-
 ### Résumé des configurations
 
 - Deux hôtes
