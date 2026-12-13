@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.pkt binary 
+*.pka binary
+*.pdf binary 
+*.png binary
+*.md text eol=lf
+Makefile text eol=lf
+*.mk text eol=lf
